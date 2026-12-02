@@ -1,7 +1,7 @@
 {
  "name": "Pedestal TV list: VESA hole positions",
- "updated": "25/11-2026",
- "count": 1540,
+ "updated": "2/12-2026",
+ "count": 1541,
  "how_to_use": "Bottom edge of the TV on a stand = the stand's top hole height - (position - 1) * 2.5 cm - upper_hole_cm. Top edge = bottom edge + height_cm.",
  "fields": {
   "brand": "Brand",
@@ -21,6 +21,25 @@
   "note": "Source note in Danish, incl. cross-checks against other sources"
  },
  "tvs": [
+  {
+   "brand": "FFALCON",
+   "series": "FF55U65",
+   "name": "FF55U65",
+   "codes": [
+    "FF55U65"
+   ],
+   "inch": 55,
+   "year": null,
+   "height_cm": 71.1,
+   "vesa_w_mm": 200,
+   "vesa_h_mm": 200,
+   "lower_hole_cm": 10.0,
+   "upper_hole_cm": 30.0,
+   "source_type": "measured",
+   "source_label": "kundemålt",
+   "source": null,
+   "note": "Kundemålt 25/11-2026: nederste VESA-hul 10 cm fra underkant."
+  },
   {
    "brand": "Hisense",
    "series": "A4N",
@@ -5258,12 +5277,12 @@
    "height_cm": 62.0,
    "vesa_w_mm": 300,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
+   "lower_hole_cm": 15.0,
+   "upper_hole_cm": 35.0,
+   "source_type": "measured",
+   "source_label": "kundemålt",
    "source": null,
-   "note": ""
+   "note": "Kundemålt 30/11-2026: nederste VESA-hul 15 cm fra underkant."
   },
   {
    "brand": "LG",
@@ -5777,7 +5796,7 @@
    "source_type": "image",
    "source_label": "billedmålt",
    "source": "Which?",
-   "note": "Billedmålt på Which?-foto (lg-43qned71b6b): nederste VESA-hul 21,3 cm fra underkant, målt ud fra VESA 300×200 som skala. Usikkerhed ca. ±1 cm."
+   "note": "Billedmålt på Which?-foto (lg-43qned71b6b): nederste VESA-hul 21,3 cm fra underkant, målt ud fra VESA 300×200 som skala. Usikkerhed ca. ±1 cm. Kundekontrol 29/11-2026: 22 cm."
   },
   {
    "brand": "LG",
@@ -20233,7 +20252,8 @@
    "series": "QN74H",
    "name": "75\" Neo QLED 4K Vision AI Smart TV QN74H (2026)",
    "codes": [
-    "QE75QN74HAUXXN"
+    "QE75QN74HAUXXN",
+    "TQ75QN74HAUXXC"
    ],
    "inch": 75,
    "year": 2026,
@@ -20252,7 +20272,8 @@
    "series": "QN74H",
    "name": "65\" Neo QLED 4K Vision AI Smart TV QN74H (2026)",
    "codes": [
-    "QE65QN74HAUXXN"
+    "QE65QN74HAUXXN",
+    "TQ65QN74HAUXXC"
    ],
    "inch": 65,
    "year": 2026,
@@ -20271,7 +20292,8 @@
    "series": "QN74H",
    "name": "55\" Neo QLED 4K Vision AI Smart TV QN74H (2026)",
    "codes": [
-    "QE55QN74HAUXXN"
+    "QE55QN74HAUXXN",
+    "TQ55QN74HAUXXC"
    ],
    "inch": 55,
    "year": 2026,
@@ -26722,12 +26744,12 @@
    "height_cm": 95.8,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.9,
+   "upper_hole_cm": 49.9,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,9 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
@@ -27140,12 +27162,12 @@
    "height_cm": 95.8,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.9,
+   "upper_hole_cm": 49.9,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,9 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
