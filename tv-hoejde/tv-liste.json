@@ -1,7 +1,7 @@
 {
  "name": "Pedestal TV list: VESA hole positions",
- "updated": "2/12-2026",
- "count": 1541,
+ "updated": "9/12-2026",
+ "count": 1542,
  "how_to_use": "Bottom edge of the TV on a stand = the stand's top hole height - (position - 1) * 2.5 cm - upper_hole_cm. Top edge = bottom edge + height_cm.",
  "fields": {
   "brand": "Brand",
@@ -6606,7 +6606,8 @@
    "series": "QNED81",
    "name": "QNED81 (2026)",
    "codes": [
-    "85QNED81B6A"
+    "85QNED81B6A",
+    "85QNED81B3A"
    ],
    "inch": 85,
    "year": 2026,
@@ -6923,12 +6924,12 @@
    "height_cm": 56.7,
    "vesa_w_mm": 200,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
+   "lower_hole_cm": 13.5,
+   "upper_hole_cm": 33.5,
+   "source_type": "measured",
+   "source_label": "kundemålt",
    "source": null,
-   "note": ""
+   "note": "Kundemålt 4/12-2026: nederste VESA-hul 13,5 cm fra underkant."
   },
   {
    "brand": "LG",
@@ -7541,12 +7542,12 @@
    "height_cm": 71.6,
    "vesa_w_mm": 300,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 28.3,
+   "upper_hole_cm": 58.3,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 28,3 cm fra underkant, målt ud fra VESA 300×300 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -8024,12 +8025,12 @@
    "height_cm": 71.6,
    "vesa_w_mm": 300,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 28.3,
+   "upper_hole_cm": 58.3,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 28,3 cm fra underkant, målt ud fra VESA 300×300 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -8062,12 +8063,12 @@
    "height_cm": 65.2,
    "vesa_w_mm": 200,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 30.5,
+   "upper_hole_cm": 50.5,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 30,5 cm fra underkant, målt ud fra VESA 200×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -8119,12 +8120,12 @@
    "height_cm": 56.5,
    "vesa_w_mm": 200,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 21.0,
+   "upper_hole_cm": 41.0,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "Which?",
+   "note": "Billedmålt på Which?-foto: nederste VESA-hul 21 cm fra underkant, målt ud fra VESA 200×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -8871,12 +8872,12 @@
    "height_cm": 71.0,
    "vesa_w_mm": 300,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 6.7,
+   "upper_hole_cm": 36.7,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "Which?",
+   "note": "Billedmålt på Which?-foto: nederste VESA-hul 6,7 cm fra underkant, målt ud fra VESA 300×300 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -8909,12 +8910,12 @@
    "height_cm": 55.8,
    "vesa_w_mm": 300,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 6.7,
+   "upper_hole_cm": 36.7,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "Which?",
+   "note": "Billedmålt på Which?-foto: nederste VESA-hul 6,7 cm fra underkant, målt ud fra VESA 300×300 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -8985,12 +8986,12 @@
    "height_cm": 71.8,
    "vesa_w_mm": 300,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 13.9,
+   "upper_hole_cm": 33.9,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 13,9 cm fra underkant, målt ud fra VESA 300×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -9004,12 +9005,12 @@
    "height_cm": 65.4,
    "vesa_w_mm": 200,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 13.9,
+   "upper_hole_cm": 33.9,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 13,9 cm fra underkant, målt ud fra VESA 200×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -9023,12 +9024,12 @@
    "height_cm": 56.7,
    "vesa_w_mm": 200,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 14.0,
+   "upper_hole_cm": 34.0,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 14 cm fra underkant, målt ud fra VESA 200×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -9099,12 +9100,12 @@
    "height_cm": 71.8,
    "vesa_w_mm": 300,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 13.9,
+   "upper_hole_cm": 33.9,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 13,9 cm fra underkant, målt ud fra VESA 300×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -9118,12 +9119,12 @@
    "height_cm": 65.4,
    "vesa_w_mm": 200,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 13.9,
+   "upper_hole_cm": 33.9,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 13,9 cm fra underkant, målt ud fra VESA 200×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -9137,12 +9138,12 @@
    "height_cm": 56.7,
    "vesa_w_mm": 200,
    "vesa_h_mm": 200,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 14.0,
+   "upper_hole_cm": 34.0,
+   "source_type": "image",
+   "source_label": "billedmålt",
+   "source": "LG",
+   "note": "Billedmålt på LG-foto: nederste VESA-hul 14 cm fra underkant, målt ud fra VESA 200×200 som skala. Usikkerhed ca. ±1 cm."
   },
   {
    "brand": "LG",
@@ -11534,6 +11535,25 @@
    "source_label": "kundemålt",
    "source": null,
    "note": "Kundemålt 2/11-2026: nederste VESA-hul 31,5 cm fra underkant."
+  },
+  {
+   "brand": "Philips",
+   "series": "PUS8503",
+   "name": "PUS8503",
+   "codes": [
+    "49PUS8503/12"
+   ],
+   "inch": 49,
+   "year": null,
+   "height_cm": 66.5,
+   "vesa_w_mm": 200,
+   "vesa_h_mm": 200,
+   "lower_hole_cm": 27.5,
+   "upper_hole_cm": 47.5,
+   "source_type": "measured",
+   "source_label": "kundemålt",
+   "source": null,
+   "note": "Kundemålt 1/12-2026: nederste VESA-hul 27,5 cm fra underkant."
   },
   {
    "brand": "Philips",
@@ -23644,7 +23664,8 @@
    "series": "S84F",
    "name": "TV 55\" OLED S84F 4K Samsung Vision AI Smart TV 2025",
    "codes": [
-    "TQ55S84FAUXXC"
+    "TQ55S84FAUXXC",
+    "QE55S84FAUXXU"
    ],
    "inch": 55,
    "year": 2025,
@@ -26725,12 +26746,12 @@
    "height_cm": 108.3,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.8,
+   "upper_hole_cm": 49.8,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,8 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
@@ -27143,12 +27164,12 @@
    "height_cm": 108.3,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.8,
+   "upper_hole_cm": 49.8,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,8 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
@@ -28372,12 +28393,12 @@
    "height_cm": 108.3,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.8,
+   "upper_hole_cm": 49.8,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,8 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
@@ -28391,12 +28412,12 @@
    "height_cm": 95.8,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.9,
+   "upper_hole_cm": 49.9,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,9 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
@@ -29220,12 +29241,12 @@
    "height_cm": 108.3,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.8,
+   "upper_hole_cm": 49.8,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,8 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
@@ -29239,12 +29260,12 @@
    "height_cm": 95.8,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
-   "source": null,
-   "note": ""
+   "lower_hole_cm": 19.9,
+   "upper_hole_cm": 49.9,
+   "source_type": "model3d",
+   "source_label": "3D-model",
+   "source": "Samsung",
+   "note": "Målt på Samsungs 3D-model af tv'et fra samsung.com: nederste VESA-hul 19,9 cm fra underkant. Metoden ramte 11 kendte mål med højst 1,2 cm afvigelse. Usikkerhed ca. ±1,5 cm."
   },
   {
    "brand": "Samsung",
