@@ -1,6 +1,6 @@
 {
  "name": "Pedestal TV list: VESA hole positions",
- "updated": "16/12-2026",
+ "updated": "23/12-2026",
  "count": 1543,
  "how_to_use": "Bottom edge of the TV on a stand = the stand's top hole height - (position - 1) * 2.5 cm - upper_hole_cm. Top edge = bottom edge + height_cm.",
  "fields": {
@@ -17848,12 +17848,12 @@
    "height_cm": 83.2,
    "vesa_w_mm": 400,
    "vesa_h_mm": 300,
-   "lower_hole_cm": null,
-   "upper_hole_cm": null,
-   "source_type": "estimate",
-   "source_label": "estimat",
+   "lower_hole_cm": 26.5,
+   "upper_hole_cm": 56.5,
+   "source_type": "measured",
+   "source_label": "kundemålt",
    "source": null,
-   "note": ""
+   "note": "Kundemålt 20/12-2026: nederste VESA-hul 26,5 cm fra underkant."
   },
   {
    "brand": "Samsung",
@@ -20753,7 +20753,8 @@
     "QE85QN80HAUXXN",
     "TQ85QN80HBUXNA",
     "GQ85QN80HAUXZG",
-    "TQ85QN80HAUXXC"
+    "TQ85QN80HAUXXC",
+    "QE85QN80HAUXZT"
    ],
    "inch": 85,
    "year": 2026,
@@ -20776,7 +20777,8 @@
     "QE75QN80HAUXXN",
     "TQ75QN80HBUXNA",
     "GQ75QN80HAUXZG",
-    "TQ75QN80HAUXXC"
+    "TQ75QN80HAUXXC",
+    "QE75QN80HAUXZT"
    ],
    "inch": 75,
    "year": 2026,
