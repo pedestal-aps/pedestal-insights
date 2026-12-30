@@ -1,7 +1,7 @@
 {
  "name": "Pedestal TV list: VESA hole positions",
- "updated": "23/12-2026",
- "count": 1543,
+ "updated": "30/12-2026",
+ "count": 1545,
  "how_to_use": "Bottom edge of the TV on a stand = the stand's top hole height - (position - 1) * 2.5 cm - upper_hole_cm. Top edge = bottom edge + height_cm.",
  "fields": {
   "brand": "Brand",
@@ -29896,6 +29896,44 @@
    "source_label": "estimat",
    "source": null,
    "note": ""
+  },
+  {
+   "brand": "Samsung",
+   "series": "UE40ES6545U",
+   "name": "UE40ES6545U",
+   "codes": [
+    "UE40ES6545U"
+   ],
+   "inch": 40,
+   "year": null,
+   "height_cm": 55.0,
+   "vesa_w_mm": 200,
+   "vesa_h_mm": 200,
+   "lower_hole_cm": 21.0,
+   "upper_hole_cm": 41.0,
+   "source_type": "measured",
+   "source_label": "kundemålt",
+   "source": null,
+   "note": "Kundemålt 28/12-2026: nederste VESA-hul 21 cm fra underkant."
+  },
+  {
+   "brand": "Samsung",
+   "series": "UE55KS9090T",
+   "name": "UE55KS9090T",
+   "codes": [
+    "UE55KS9090T"
+   ],
+   "inch": 55,
+   "year": null,
+   "height_cm": 70.5,
+   "vesa_w_mm": 400,
+   "vesa_h_mm": 400,
+   "lower_hole_cm": 6.0,
+   "upper_hole_cm": 46.0,
+   "source_type": "measured",
+   "source_label": "kundemålt",
+   "source": null,
+   "note": "Kundemålt 28/12-2026: nederste VESA-hul 6 cm fra underkant."
   },
   {
    "brand": "Sony",
